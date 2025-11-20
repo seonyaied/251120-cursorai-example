@@ -46,7 +46,7 @@ document.querySelector('#app').innerHTML = `
       <div class="hero-avatar" aria-hidden="true">🙂</div>
       <div>
         <p class="hero-greeting">안녕하세요,</p>
-        <h1 class="hero-name">당신의 이름을 여기에 입력하세요.</h1>
+        <h1 class="hero-name">당신의 이름을 여기에 </h1>
         <p class="hero-role">AI/디자인을 사랑하는 크리에이터</p>
       </div>
     </section>
